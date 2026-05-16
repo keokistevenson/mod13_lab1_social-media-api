@@ -1,0 +1,21 @@
+{
+  "name": "mod13_lab1_social-media-api",
+  "version": "1.0.0",
+  "description": "Social Media API",
+  "main": "server.js",
+  "scripts": {
+    "test": "echo \"Error: no test specified\" && exit 1",
+    "start": "node server.js",
+    "dev":"nodemon server.js"
+  },
+  "keywords": [],
+  "author": "Keoki Stevenson",
+  "license": "ISC",
+  "type": "commonjs",
+  "dependencies": {
+    "dotenv": "^17.4.2",
+    "express": "^5.2.1",
+    "mongodb": "^7.2.0",
+    "nodemon": "^3.1.14"
+  }
+}
